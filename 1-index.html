@@ -1,0 +1,148 @@
+<!doctype html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>إلزام | فوترة إلكترونية متوافقة للمتاجر الصغيرة في السعودية</title>
+<meta name="description" content="إلزام يساعد المنشآت الصغيرة على الاستعداد للموجة 25 من الفوترة الإلكترونية (موعد الربط 1 فبراير 2027). فحص الأهلية وإعداد أول فاتورة مجاناً في النسخة التجريبية.">
+<meta property="og:title" content="إلزام: فوترة متوافقة في دقيقة">
+<meta property="og:description" content="افحص أهليتك للموجة 25 وجهّز أول فاتورة متوافقة. إعداد مجاني في النسخة التجريبية.">
+<style>
+:root{--ink:#14201b;--mut:#5a675f;--bg:#f7f5ef;--card:#fff;--g:#0f6b4a;--g2:#0b5239;--line:#e3dfd3;--warn:#b4541a}
+*{box-sizing:border-box}
+body{margin:0;font-family:"Segoe UI",Tahoma,"Noto Naskh Arabic",Arial,sans-serif;background:var(--bg);color:var(--ink);line-height:1.8}
+a{color:var(--g)}
+.w{max-width:1040px;margin:0 auto;padding:0 20px}
+header{background:#fff;border-bottom:1px solid var(--line)}
+header .w{display:flex;justify-content:space-between;align-items:center;height:64px}
+.logo{font-weight:800;font-size:22px;color:var(--g2);letter-spacing:.5px}
+.logo small{font-weight:500;color:var(--mut);font-size:13px;margin-inline-start:8px}
+.btn{display:inline-block;background:var(--g);color:#fff;padding:12px 22px;border-radius:10px;text-decoration:none;font-weight:700;border:0;font-size:16px;cursor:pointer}
+.btn:hover{background:var(--g2)}
+.btn.o{background:#fff;color:var(--g);border:1.5px solid var(--g)}
+.hero{padding:64px 0 40px}
+.hero h1{font-size:clamp(30px,5vw,52px);line-height:1.25;margin:0 0 16px}
+.hero p{font-size:19px;color:var(--mut);max-width:640px;margin:0 0 24px}
+.count{display:inline-flex;gap:10px;align-items:baseline;background:#fff7ee;border:1px solid #f0d6bb;color:var(--warn);padding:8px 16px;border-radius:999px;font-weight:700;margin-bottom:20px}
+.count b{font-size:24px}
+section{padding:44px 0;border-top:1px solid var(--line)}
+h2{font-size:28px;margin:0 0 8px}
+.sub{color:var(--mut);margin:0 0 24px}
+.grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(260px,1fr));gap:16px}
+.card{background:var(--card);border:1px solid var(--line);border-radius:14px;padding:22px}
+.card h3{margin:0 0 6px;font-size:18px}
+.card p{margin:0;color:var(--mut)}
+label{display:block;font-weight:700;margin:12px 0 6px}
+input,select{width:100%;padding:12px;border:1.5px solid var(--line);border-radius:10px;font-size:17px;font-family:inherit;background:#fff}
+.res{margin-top:16px;padding:16px;border-radius:12px;display:none}
+.res.y{display:block;background:#e9f6ef;border:1px solid #bfe3cf}
+.res.n{display:block;background:#f1f1ee;border:1px solid var(--line)}
+table{width:100%;border-collapse:collapse;margin-top:12px;background:#fff;border-radius:12px;overflow:hidden}
+td,th{padding:10px 12px;border-bottom:1px solid var(--line);text-align:start}
+.tot td{font-weight:800;background:#f3f8f5}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px}
+@media(max-width:760px){.two{grid-template-columns:1fr}}
+.steps{counter-reset:s;display:grid;gap:14px}
+.step{display:flex;gap:14px;align-items:flex-start}
+.step:before{counter-increment:s;content:counter(s);background:var(--g);color:#fff;min-width:34px;height:34px;border-radius:50%;display:flex;align-items:center;justify-content:center;font-weight:800}
+details{background:#fff;border:1px solid var(--line);border-radius:12px;padding:14px 18px;margin-bottom:10px}
+summary{font-weight:700;cursor:pointer}
+.note{background:#fff;border:1px dashed var(--g);border-radius:12px;padding:16px;color:var(--ink)}
+footer{padding:32px 0;color:var(--mut);font-size:14px;border-top:1px solid var(--line)}
+</style>
+</head>
+<body>
+<header><div class="w"><div class="logo">إلزام<small>Ilzam</small></div><a class="btn" href="#join">احجز إعدادك المجاني</a></div></header>
+
+<div class="w hero">
+  <div class="count">متبقي على موعد ربط الموجة 25: <b id="days">--</b> يوماً</div>
+  <h1>فوترة إلكترونية متوافقة،<br>جاهزة قبل الموعد</h1>
+  <p>إلزام يساعد المتاجر والمحلات الصغيرة على الاستعداد للموجة 25 من الفوترة الإلكترونية. نتحقق من أهليتك، ثم نجهز معك أول فاتورة متوافقة، من الجوال وبدون نظام محاسبة معقد.</p>
+  <a class="btn" href="#join">احجز إعدادك المجاني</a> <a class="btn o" href="#check">افحص أهليتك</a>
+</div>
+
+<div class="w"><div class="note"><b>صراحة من البداية:</b> إلزام في نسخة تجريبية. الإعداد الأول يتم على حل فوترة قائم ومتوافق، ولا ندّعي أن منتجنا معتمد من الهيئة. نطلب منك 15 دقيقة من ملاحظاتك فقط مقابل الإعداد المجاني.</div></div>
+
+<section id="check"><div class="w">
+  <h2>هل منشأتك ضمن الموجة 25؟</h2>
+  <p class="sub">تشمل الموجة 25 المنشآت التي تجاوز إيرادها الخاضع لضريبة القيمة المضافة 187,500 ريال في أي سنة من 2022 إلى 2025، وموعد ربط الحل بمنصة فاتورة 1 فبراير 2027.</p>
+  <div class="card" style="max-width:560px">
+    <label for="rev">أعلى إيراد سنوي خاضع للضريبة بين 2022 و2025 (ريال)</label>
+    <input id="rev" inputmode="numeric" placeholder="مثال: 240000">
+    <div id="res" class="res"></div>
+  </div>
+  <p class="sub" style="margin-top:12px">الفحص إرشادي. للتأكد الرسمي راجع <a href="https://zatca.gov.sa/en/MediaCenter/News/Pages/Wave25-E-invoicing.aspx" target="_blank" rel="noopener">إعلان هيئة الزكاة والضريبة والجمارك</a>.</p>
+</div></section>
+
+<section><div class="w">
+  <h2>كيف نجهزك</h2>
+  <p class="sub">ثلاث خطوات، جلسة واحدة عن بُعد.</p>
+  <div class="steps">
+    <div class="step"><div><b>نتحقق من أهليتك.</b> هل أنت ضمن الموجة 25، وهل نشاطك مسجل في ضريبة القيمة المضافة.</div></div>
+    <div class="step"><div><b>نختار الحل المتوافق الأنسب ونربطه بمنصة فاتورة.</b> رمز التحقق (OTP) تدخله أنت بنفسك، ولا نطلب كلمات سر.</div></div>
+    <div class="step"><div><b>نصدر معك أول فاتورة متوافقة.</b> ونشرح الفرق بين فاتورة الشركات (تُصادَق قبل الإصدار) وفاتورة الأفراد (تُبلَّغ خلال 24 ساعة).</div></div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>جرّب فكرة الفاتورة</h2>
+  <p class="sub">حاسبة توضح كيف تُحسب ضريبة 15% على كل سطر. هذا نموذج توضيحي، وليس فاتورة صالحة نظامياً.</p>
+  <div class="two">
+    <div class="card">
+      <label for="item">الصنف</label><input id="item" value="عسل سدر 500 جم">
+      <label for="price">السعر قبل الضريبة (ريال)</label><input id="price" inputmode="decimal" value="1000">
+      <label for="qty">الكمية</label><input id="qty" inputmode="numeric" value="1">
+    </div>
+    <div class="card">
+      <b>فاتورة ضريبية مبسطة (نموذج)</b>
+      <table><tr><td id="oi">عسل سدر 500 جم</td><td id="ot">1,000.00</td></tr>
+      <tr><td>ضريبة القيمة المضافة 15%</td><td id="ov">150.00</td></tr>
+      <tr class="tot"><td>الإجمالي</td><td id="og">1,150.00</td></tr></table>
+    </div>
+  </div>
+</div></section>
+
+<section><div class="w">
+  <h2>لماذا إلزام</h2>
+  <div class="grid">
+    <div class="card"><h3>فوترة فقط، بلا محاسبة</h3><p>أرخص حزمة محاسبة منشورة لدى المنافسين تبدأ من 99 ريالاً شهرياً (Wafeq، دفع سنوي). أنت قد تحتاج جزءاً صغيراً منها فقط.</p></div>
+    <div class="card"><h3>إعداد شخصي بالعربية</h3><p>جلسة واحدة حتى تصدر أول فاتورة، بدل التعلم وحدك من وثائق تقنية.</p></div>
+    <div class="card"><h3>صدق في التقدير</h3><p>نخبرك بما هو متاح اليوم وبما هو قيد التطوير، ولا نطلب منك دفعاً مسبقاً.</p></div>
+  </div>
+</div></section>
+
+<section id="join"><div class="w">
+  <h2>احجز إعدادك المجاني</h2>
+  <p class="sub">أرسل لنا إيميلاً بنوع نشاطك ومدينتك، ونرد عليك لتحديد موعد الجلسة.</p>
+  <a class="btn" id="mail" href="mailto:aysariyad96@gmail.com?subject=%D9%85%D9%88%D8%AC%D8%A9%2025%20-%20%D8%A5%D8%B9%D8%AF%D8%A7%D8%AF%20%D9%85%D8%AC%D8%A7%D9%86%D9%8A&body=%D9%86%D9%88%D8%B9%20%D8%A7%D9%84%D9%86%D8%B4%D8%A7%D8%B7%3A%0A%D8%A7%D9%84%D9%85%D8%AF%D9%8A%D9%86%D8%A9%3A">راسلنا على aysariyad96@gmail.com</a>
+</div></section>
+
+<section><div class="w">
+  <h2>أسئلة شائعة</h2>
+  <details><summary>هل إلزام معتمد من هيئة الزكاة والضريبة والجمارك؟</summary><p>لا. إلزام في نسخة تجريبية ولم يكمل اعتماداً. الإعداد الأول يتم على حل فوترة قائم ومتوافق، ونخبرك باسمه وسعره قبل أي التزام.</p></details>
+  <details><summary>كم تكلفة الإعداد؟</summary><p>الإعداد الأول مجاني في النسخة التجريبية مقابل 15 دقيقة من ملاحظاتك. لا نجمع أي مدفوعات في هذه المرحلة.</p></details>
+  <details><summary>ماذا لو لم تشملني الموجة 25؟</summary><p>نخبرك بصراحة، ولا ضغط عليك. قد تأتي موجتك لاحقاً، والتجهيز المبكر لا يضر.</p></details>
+  <details><summary>هل تطلبون كلمات سر دخولي لمنصة فاتورة؟</summary><p>لا. رمز التحقق تدخله أنت بنفسك أثناء الجلسة.</p></details>
+</div></section>
+
+<footer><div class="w">إلزام، مشروع مستقل وليس جهة حكومية. المعلومات التنظيمية مأخوذة من إعلانات هيئة الزكاة والضريبة والجمارك وقت النشر (27 نوفمبر 2026)، وقد تتغير؛ راجع المصدر الرسمي دائماً.</div></footer>
+
+<script>
+const f=n=>n.toLocaleString('en-US',{minimumFractionDigits:2,maximumFractionDigits:2});
+const dl=Math.max(0,Math.ceil((new Date('2027-02-01T00:00:00+03:00')-Date.now())/864e5));
+document.getElementById('days').textContent=dl;
+const rev=document.getElementById('rev'),res=document.getElementById('res');
+rev.addEventListener('input',()=>{
+ const v=parseFloat(rev.value.replace(/[^0-9.]/g,''));
+ if(isNaN(v)){res.className='res';return}
+ if(v>187500){res.className='res y';res.innerHTML='<b>على الأرجح أنت ضمن الموجة 25.</b> موعد الربط 1 فبراير 2027 (متبقي '+dl+' يوماً). أرسل لنا لنرتب لك جلسة الإعداد المجانية.'}
+ else{res.className='res n';res.innerHTML='<b>إيرادك أقل من حد الموجة 25 (187,500 ريال).</b> قد تأتي موجتك لاحقاً، وتحقق من إعلانات الهيئة. يسعدنا مساعدتك متى احتجت.'}
+});
+const p=document.getElementById('price'),q=document.getElementById('qty'),it=document.getElementById('item');
+function calc(){const a=parseFloat(p.value)||0,n=parseInt(q.value)||0,s=a*n,v=s*0.15;
+ document.getElementById('oi').textContent=(it.value||'صنف')+' × '+n;
+ document.getElementById('ot').textContent=f(s);document.getElementById('ov').textContent=f(v);document.getElementById('og').textContent=f(s+v)}
+[p,q,it].forEach(e=>e.addEventListener('input',calc));calc();
+</script>
+</body>
+</html>
